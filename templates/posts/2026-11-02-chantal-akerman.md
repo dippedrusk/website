@@ -9,6 +9,8 @@ layout: layouts/post
 
 TODO insert map here
 
+## Contents
+
 [[toc]]
 
 ## Introduction
@@ -29,7 +31,7 @@ This was the point where the work suddenly ballooned, because two things became 
 First, there were a number of films with what looked like relevant public places in Brussels that were not listed anywhere online.
 I wanted to find as many as I could.
 Second, the real-life locations were going to need a lot more specificity.
-For example, one of the locations, Brussels Central Station, is enormous and has many entry points, but only one corresponding to shots in _Portrait of a Young Girl at the End of the 60s in Brussels_.
+For example, one of the locations, Brussels Central Station, is enormous and has many entry points, but only one corresponding to the shot displaying the station name in _Portrait of a Young Girl at the End of the 60s in Brussels_.
 In 2024 I struggled to just get into the station to find my train;
 you can imagine how much worse it would be if I had been looking for a specific filming location.
 To solve this problem, I tried using Google Street View to get specific coordinates, and I was delighted to find that it has excellent coverage in Brussels.
@@ -137,7 +139,7 @@ Anyway, Anna meets her mother in the Brussels South train station, which is unre
 Together they go to eat at what used to be the station restaurant and buffet.
 This was something many Belgian train stations used to have, but which have now been replaced by many smaller fast food options.[^station-buffets]
 Thanks, capitalism?
-For comparison, see this image of the Bruxelles-Midi buffet from 1952 (posted on the Train World Heritage Facebook account, from the SNCB Collection).
+For comparison, see this image of the Bruxelles-Midi buffet from 1952 (posted on the Train World Heritage Facebook account, from the SNCB Collection).[^train-world-heritage]
 
 TODO buffet photo
 
@@ -167,7 +169,7 @@ More on this later.
 TODO koningsplein view to town hall
 
 Don't be fooled by the tram lines in front of the square and expect to take a tram from here like Michèle and Danielle do.
-After they talk in front of the square, Akerman cleverly cuts to a shot of them getting onto a tram, _implying_ that it happens here, but there is no tram stop at this point, just two stops on the streets flanking the square - Royale and Palais.
+After they talk in front of the square, the film cuts to a shot of them getting onto a tram, _implying_ that it happens here, but there is no tram stop at this point, just two stops on the streets flanking the square - Royale and Palais.
 
 TODO waiting for tram shot
 
@@ -246,7 +248,7 @@ TODO 44 tervuren shot
 
 It is noteworthy that in the span of her career, the first real film Akerman made, _Saute ma ville_, and the last, _No Home Movie_, are both filmed in her family's apartments, 47 years apart.[^saute-ma-ville]
 They are not the same apartment, however:
-This booklet begins with the first one which is the northernmost point of our tour, and ends at the southernmost, Avenue Winston Churchill 152.[^nl-article]
+We begin with the first one which is the northernmost point of our tour, and ends at the southernmost, Avenue Winston Churchill 152.[^nl-article]
 The majority of this film happens indoors, observing the elderly Natalia Akerman, and most of the outdoor shots are filmed not in Brussels or even in New York between Skype calls, but rather in Israel.[^no-home-movie-israel]
 
 For some brief moments, however, Chantal Akerman looks out at the street from her mother's Brussels apartment, and films life going on outside.
@@ -317,6 +319,7 @@ TODO add a couple of photos
 [^cote-dor]: <https://www.brusselstimes.com/1486429/when-will-the-sun-shine-on-brussels-midi-station>
 [^brusselization]: <https://www.brusselstimes.com/270731/the-meaning-of-brusselization>
 [^station-buffets]: <https://rixke.tassignon.be/spip.php?article1165>
+[^train-world-heritage]: <https://www.facebook.com/trainworldmuseum/videos/fr-%EF%B8%8F-buffet-van-het-station-brussel-zuid-december-1952-collectie-nmbs-train-worl/907160817679612/>
 [^koningsplein]: <https://monument.heritage.brussels/fr/streets/10001095>
 [^godfrey-statue]: <https://monument.heritage.brussels/fr/Bruxelles_Pentagone/Place_Royale/A002/39926>
 [^st-james-coudenberg]: <https://monument.heritage.brussels/fr/Bruxelles_Pentagone/Place_Royale/6A/30521>
