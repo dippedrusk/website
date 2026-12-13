@@ -7,7 +7,10 @@ tags:
 layout: layouts/post
 ---
 
-TODO insert map here
+<figure>
+    <img src="/static/img/akerman-tour/full_tour.png">
+    <figcaption><a href="https://maps.app.goo.gl/JnHiwsfqfeonUkKH7">Full tour on Google Maps</a>.</figcaption>
+</figure>
 
 ## Contents
 
@@ -21,7 +24,9 @@ Brussels is where Akerman is from and where she shot a bunch of films, but no su
 I started by looking for filming locations on Letterboxd and IMDb.
 That was... not helpful:
 
-TODO add IMDB screenshot
+<figure>
+    <img height="80%" width="80%" src="/static/img/akerman-tour/imdb_screenshot.png">
+</figure>
 
 I then started looking more broadly for anything written about Akerman's connections to and filming in Brussels, in English, French, and Dutch.
 I found exactly three useful articles—one in each language—that gave me a handful of real locations that I started collecting in a list on Google Maps.
@@ -294,7 +299,10 @@ I hope you have enjoyed your Chantal Akerman tour of Brussels and learned some i
 
 ## A shorter tour
 
-TODO add short map and link
+<figure>
+    <img src="/static/img/akerman-tour/short_tour.png">
+    <figcaption><a href="https://maps.app.goo.gl/TPNsR1hZRnCa3vCp8">Short tour on Google Maps</a>.</figcaption>
+</figure>
 
 ## Photos from the tour
 
