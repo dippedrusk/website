@@ -8,7 +8,7 @@ layout: layouts/post
 ---
 
 <figure>
-    <img src="/static/img/akerman-tour/full_tour.png">
+    <img height="1112px" width="794px" src="/static/img/akerman-tour/full_tour.png">
     <figcaption><a href="https://maps.app.goo.gl/JnHiwsfqfeonUkKH7">Full tour on Google Maps</a>.</figcaption>
 </figure>
 
@@ -25,7 +25,7 @@ I started by looking for filming locations on Letterboxd and IMDb.
 That was... not helpful:
 
 <figure>
-    <img height="80%" width="80%" src="/static/img/akerman-tour/imdb_screenshot.png">
+    <img height="1247px" width="610px" src="/static/img/akerman-tour/imdb_screenshot.png">
 </figure>
 
 I then started looking more broadly for anything written about Akerman's connections to and filming in Brussels, in English, French, and Dutch.
@@ -68,13 +68,18 @@ It is a school in the "eclecticist" style,[^mutsaard-school] clearly recoverable
 Back in the 60s when Akerman was filming this, it was still an elementary school, but a different one.
 The building hasn't changed much since filming, but some extensions have been added according to the Brussels Inventory of Architectural Heritage.
 
-TODO add titel card shot and the blurry one of the school
+<figure>
+    <img height="49%" width="49%" src="/static/img/akerman-tour/saute_ma_ville_title.png">
+    <img height="49%" width="49%" src="/static/img/akerman-tour/saute_ma_ville_school.png">
+</figure>
 
 Before we go indoors and experience the chaos of _Saute ma ville_, a further shot of the street shows a church that is still around.
 It is a Mormon church now,[^mormon-church] but I don't have any evidence as to whether it's always been one.
 Beyond these unique buildings and the various tall apartment complexes, Avenue Mutsaard features Art Deco and Beaux-Arts-style townhouses,[^ave-mutsaard] none of which are actually featured in the film.
 
-TODO mormon church still
+<figure>
+    <img height="70%" width="70%" src="/static/img/akerman-tour/saute_ma_ville_church.png">
+</figure>
 
 As a final fun fact, I probably wouldn't have found this street without fuzzy string matching, because the Chantal Akerman Foundation is the only place that mentions the filming location and that it was her family apartment, but they made a typo and called it Avenue Mustaard.[^saute-ma-ville]
 Saved by computers!
@@ -91,7 +96,9 @@ Interestingly, Google Maps seems to have this wrong too.
 All the buildings around it have the correct postal code of 1000, but 23 quai du Commerce says 1080.
 Akerman really got Google to switch to her reality, what a queen!
 
-TODO 23 still
+<figure>
+    <img height="70%" width="70%" src="/static/img/akerman-tour/jeanne_dielman_23.png">
+</figure>
 
 Like _Saute ma ville_, _Portrait of a Lazy Woman_, and _Je tu il elle_, most of _Jeanne Dielman_ happens indoors, where the rituals in Jeanne's home and their subsequent breakdown are masterfully constructed.
 However, her routine also involves going outside for various errands, and this shows us some other interesting parts of Brussels.
@@ -99,14 +106,17 @@ Since Jeanne goes to several places, I picked just three interesting ones for a 
 She shops for buttons on Fiennesstraat and on Rue Pletinckx,[^imdb-jeanne-dielman] where you see two significant Brussels buildings in the background, the Anderlecht town hall[^anderlecht-town-hall] and the iconic Halles Saint-Géry market hall / exhibition space.[^halles-saint-gery]
 Both are pretty buildings in the Flemish Neo-Renaissance style, but the first has a plaque declaring colonial sympathies and the second is a cool place to get a drink, so, you know, one of those is clearly a better choice if you're short on time.
 
-TODO anderlecht town hall
-
-TODO halles saint gery
+<figure>
+    <img height="49%" width="49%" src="/static/img/akerman-tour/jeanne_dielman_anderlecht.png">
+    <img height="49%" width="49%" src="/static/img/akerman-tour/jeanne_dielman_halles.png">
+</figure>
 
 Jeanne also regularly walks through the Place Alphons Lemmens,[^place-alphons-lemmens] where she even meets a friend.
 The buildings in the background have stayed the same since the film, which was useful since tree cover in Street View makes the square almost unrecognizable otherwise.
 
-TODO place alphons lemmens
+<figure>
+    <img height="70%" width="70%" src="/static/img/akerman-tour/jeanne_dielman_place.png">
+</figure>
 
 Finally, she takes tram 19 at a stop below street level.
 This is _not_ a location on the tour as it does not exist anymore.
@@ -114,7 +124,9 @@ Rather than going from Groot-Bijgaarden to Place St-Denis as indicated in this s
 This new route bypasses all the underground premetro stations it previously took, which have also since been converted to metro stations with different train tracks.
 If we didn't know when this film was made, this tram sign would put it between 1968 and 1988.[^19-tram-history]
 
-TODO tram route
+<figure>
+    <img height="70%" width="70%" src="/static/img/akerman-tour/jeanne_dielman_tram.png">
+</figure>
 
 ## The Meetings of Anna (1978)
 
@@ -134,11 +146,11 @@ Before the 90s, a Côte D'Or factory nearby welcomed arriving passengers with th
 That factory is gone now, and lots of construction has also happened since, particularly of office buildings.
 Some consider this neighbourhood a prime example of what urban planners literally call "Brusselization," chaotic urban development that fragments the cityscape, especially by replacing culturally important buildings with high-rises.[^brusselization]
 
-TODO brussels north
-
-TODO brussels central
-
-TODO brussels midi
+<figure>
+    <img height="32%" width="32%" src="/static/img/akerman-tour/meetings_north.png">
+    <img height="32%" width="32%" src="/static/img/akerman-tour/meetings_central.png">
+    <img height="32%" width="32%" src="/static/img/akerman-tour/meetings_midi.png">
+</figure>
 
 Anyway, Anna meets her mother in the Brussels South train station, which is unrecognizable now due to extensive renovations to everything—floors, walls, ceilings.
 Together they go to eat at what used to be the station restaurant and buffet.
@@ -146,9 +158,10 @@ This was something many Belgian train stations used to have, but which have now 
 Thanks, capitalism?
 For comparison, see this image of the Bruxelles-Midi buffet from 1952 (posted on the Train World Heritage Facebook account, from the SNCB Collection).[^train-world-heritage]
 
-TODO buffet photo
-
-TODO buffet reference
+<figure>
+    <img height="59%" width="59%" src="/static/img/akerman-tour/meetings_buffet.png">
+    <img height="39%" width="39%" src="/static/img/akerman-tour/historical_buffet.png">
+</figure>
 
 After eating here, Anna and her mother walk past several bars and restaurants on their way to a hotel, all of which are filmed in a way that shows their interiors and patrons through windows, but not the names of the establishments or anything else that could help me clue into the location.
 So that's all for _The Meetings of Anna_ filming locations.
@@ -158,7 +171,9 @@ So that's all for _The Meetings of Anna_ filming locations.
 _Toute une nuite_ has Akerman's command over liminal spaces on full display; things happen on thresholds, sidewalks, in empty bars and stairwells, all in the dim light and quiet of nighttime, as people seek love and connection or lie next to partners, their minds a millions miles away.
 In between these shots we see two rather concrete locations in Brussels, Koningsplein and Place de la Vieille Halle aux Blés.
 
-TODO koningsplein
+<figure>
+    <img height="70%" width="70%" src="/static/img/akerman-tour/toute_koningsplein.png">
+</figure>
 
 Koningsplein (King's Square, or the Place Royale in French), is a neoclassical square in the Royal Quarter of Brussels.[^koningsplein]
 At the centre of the square is a statue of Godfrey of Bouillon on a horse, the base of which is central in the shot above.[^godfrey-statue]
@@ -168,24 +183,27 @@ The entrance to the church is framed by two enormous statues of King David and M
 The statue directly faces a wide road, the Rue Montagne de la Cour.
 If you turn towards it, you will see the relatively high elevation of this particular square over the more central part of the city.
 This vantage point and the distance provides an excellent view of the spire of the Brussels Town Hall in the background.
-You may recognize this view, as well as the buildings in the square from a different Akerman film, _Portrait of a Young Girl at the End of the 60s in Brussels_, where several more streets around this location are extensively used, including the archways that open to the Rue de Namur.
-More on this later.
-
-TODO koningsplein view to town hall
-
+You may recognize this view, as well as the buildings in the square from a different Akerman film, _Portrait of a Young Girl at the End of the 60s in Brussels_, where several more streets around this location are extensively used, including the archways that open to the Rue de Namur (more on this later).
 Don't be fooled by the tram lines in front of the square and expect to take a tram from here like Michèle and Danielle do.
 After they talk in front of the square, the film cuts to a shot of them getting onto a tram, _implying_ that it happens here, but there is no tram stop at this point, just two stops on the streets flanking the square - Royale and Palais.
 
-TODO waiting for tram shot
+<figure>
+    <img height="49%" width="49%" src="/static/img/akerman-tour/toute_koningsplein_view.png">
+    <img height="49%" width="49%" src="/static/img/akerman-tour/portrait_koningsplein_view.png">
+</figure>
 
 Getting back to _Toute une nuite_, our final stop is the Place de la Vieille Halle aux Blés, a triangular "square" that gets its name from its history as a grain market all the way back in the Middle Ages![^place-de-la-vieille-halle-aux-bles]
 The area to the right of the square was meant to be for Provincial Government of Brabant offices, but languished as a parking lot between 1961 and 1993, which you see in this shot.
 This area is full of buildings now, and the square itself has been renovated, with seating, planted trees, and even a statue of Belgian singer Jacques Brel.[^jacques-brel]
 All these changes make the modern square almost unrecognizable from the film, but the balcony and window design of the building in this shot allowed me to pin it down.
 
-TODO place de la vieille halle aux bles
+<figure>
+    <img height="70%" width="70%" src="/static/img/akerman-tour/toute_place.png">
+</figure>
 
-TODO balcony shot toute une nuite
+<figure>
+    <img height="70%" width="70%" src="/static/img/akerman-tour/toute_balcony.png">
+</figure>
 
 ## Portrait of a Young Girl at the End of the 60s in Brussels (1994)
 
@@ -196,14 +214,21 @@ Le Coq on Rue Auguste Orts is a typical "brown cafe" or "brown bar" in Brussels,
 In fact you don't see all that much of this cafe in the film, but a Le Monde journalist reports this location in an article about Akerman and Brussels written with the help of the Brussels tourist office.[^fr-article]
 The red wood has stayed the same but the windows have changed and the sidewalk has also been repaved since 2009, necessitating some serious sleuthing on Google Maps.
 
-TODO 3 stills of le coq
+<figure>
+    <img height="32%" width="32%" src="/static/img/akerman-tour/portrait_coq1.png">
+    <img height="32%" width="32%" src="/static/img/akerman-tour/portrait_coq2.png">
+    <img height="32%" width="32%" src="/static/img/akerman-tour/portrait_coq3.png">
+</figure>
 
 From there, she runs to school to see her best friend that she is also in gay love with.
 These shots are filmed outside the Lycée Emile Jacqmain high school, which a reverse image search was able to figure out.
 Identifying that the precise location was the Rue Belliard entrance to Leopold Park required comparing multiple shots of the school gates in the film to gates all around the park, and confirming with the colours of the buildings in the background.
 I was surprised to find several gates with different ironwork at the same park.
 
-TODO gates of the school x 2
+<figure>
+    <img height="49%" width="49%" src="/static/img/akerman-tour/portrait_gate1.png">
+    <img height="49%" width="49%" src="/static/img/akerman-tour/portrait_gate2.png">
+</figure>
 
 After this, Michèle goes to the cinema, where she meets the deserter Paul.
 The Le Monde article reports that this is filmed in the Cinematek in Brussels, where Akerman says she received her actual film education after she dropped out of film school.
@@ -220,34 +245,43 @@ No one remembers.[^andrew-bujalski]
 I would venture that it could have something to do with the mall's name, Golden Fleece.
 Akerman also thanks the mall explicitly over a pan of the Brussels skyline at the end of _The Eighties_, a film that both experimentally explores acting and previews _Golden Eighties_ to attract investors.[^the-eighties]
 
-TODO avenue de la toison d'or
-
-TODO boulevard de waterloo
+<figure>
+    <img height="49%" width="49%" src="/static/img/akerman-tour/portrait_waterloo.png">
+    <img height="49%" width="49%" src="/static/img/akerman-tour/portrait_toison.png">
+</figure>
 
 Back to the film at hand. Michèle and Paul eventually walk around the Place Royale area which I focused on more in the section on _Toute une nuite_.
 The extensive shots here provide an excellent view of all the architecture in the area, including some buildings on the opposite side of the square, like the Magritte Museum and the Belgium Royal Museums of Fine Arts.
 There are also a number of shots of the archways to the Rue de Namur, which for reasons unknown to me, are blurred out in Google Maps, making it quite a challenge to identify without the wealth of panning shots in this film, unlike Akerman's usual static, perfectly geometrically framed, Hopperesque shots.
 
-TODO rue de namur
+<figure>
+    <img height="70%" width="70%" src="/static/img/akerman-tour/portrait_namur.png">
+</figure>
 
 In the film, Michèle and Paul soon go to Brussels Central Station, one of the train stations that appears (though briefly) in _The Meetings of Anna_ as well.
 The ancient sign outside the station and the general structure of the interior look the same as before, but the flooring and walls have all been redone dramatically at the platform level.
 
-TODO brussel centraal
+<figure>
+    <img height="70%" width="70%" src="/static/img/akerman-tour/portrait_central.png">
+</figure>
 
 After seeing this many stills from this film, it's a good time to point out that Michèle's outfit, the only one she wears the entire time, actually belonged to Chantal Akerman.[^circe-lethem]
 Akerman picked out the top and the pants (which needed to be altered) and handed them to Circé Lethem.
 This is another sign that this film is deeply autobiographical, but Akerman wasn't open about this in her direction, and Lethem at 17 also didn't quite understand what it was all about.
 It is a film she still rewatches and gets more out of every time.
 
-TODO brussel centraal inside
+<figure>
+    <img height="70%" width="70%" src="/static/img/akerman-tour/portrait_central_inside.png">
+</figure>
 
 Towards the end of the film, Michèle, now back with her best friend Danielle, takes the tram to a party where the greatest scene in cinema history soon unfolds.
 The editing suggests that the tram goes directly from the Place Royale to the beautiful forested area where they get off the 44 to Tervuren.
 However, at no point in history did the 44 go through the Place Royale area (even in its earlier incarnation as route 40).[^44-tram]
 The actual stop where they get off is likely to be Duivenschieting or Tir Aux Pigeons in the middle of the Sonian Forest.
 
-TODO 44 tervuren shot
+<figure>
+    <img height="70%" width="70%" src="/static/img/akerman-tour/portrait_44.png">
+</figure>
 
 ## No Home Movie (2015)
 
@@ -260,7 +294,9 @@ For some brief moments, however, Chantal Akerman looks out at the street from he
 These few shots allowed me to trace the location of this film, because I could vaguely make out that the tram stop on the street below had a name beginning with the letter C.
 I went through every tram stop that starts with a C in Brussels on Street View until I found Cavell, and from there, the identification of the building was instant thanks to its distinctive balcony railings, and the view of the exquisite hotel across the square in the Picturesque architectural style.[^les-tourelles]
 
-TODO balcony shot
+<figure>
+    <img height="70%" width="70%" src="/static/img/akerman-tour/no_home_movie.png">
+</figure>
 
 In the film, people wait for their trams and buses, walk, drive, and generally go about their lives entirely ignorant of and apathetic to the slow dying happening inside.
 Akerman doesn't even go out onto the balcony; she films all this through glass and a sheer curtain that makes everything look foggy and otherworldly, adding to this sense of the worlds inside and outside being completely disconnected from each other.
@@ -281,7 +317,9 @@ Although several news outlets reported on the alley and the mural, only one had 
 Sylviane Akerman (Chantal Akerman's sister and the president of the Chantal Akerman Foundation), Marilyn Watelet (producer and close collaborator), Aurore Clément (lead of _The Meetings of Anna_) were all in attendance.
 This photo and some complex maneuvering on Street View allowed me to locate the plaque and the alley, which wasn't previously marked on Google Maps.
 
-TODO photo of the unveiling
+<figure>
+    <img height="70%" width="70%" src="/static/img/akerman-tour/plaque_unveiling.jpg">
+</figure>
 
 Curiously, the _Rue_ Chantal Akerman behind the BELEXPO building, had none of this fanfare for its opening.
 In fact I can find no evidence of when it came to be as there seems to be no reporting about it at all.
@@ -306,7 +344,21 @@ I hope you have enjoyed your Chantal Akerman tour of Brussels and learned some i
 
 ## Photos from the tour
 
-TODO add a couple of photos
+<figure>
+    <img src="/static/img/akerman-tour/tour1.png">
+</figure>
+
+<figure>
+    <img src="/static/img/akerman-tour/tour2.png">
+</figure>
+
+<figure>
+    <img src="/static/img/akerman-tour/tour3.png">
+</figure>
+
+<figure>
+    <img src="/static/img/akerman-tour/tour4.png">
+</figure>
 
 [^mutsaard-school]: <https://monument.heritage.brussels/fr/Bruxelles_Laeken/Avenue_Mutsaard/69/38516>
 [^reine-astrid]: <https://instructionpublique.bruxelles.be/fr/etablissement/ecole-primaire-reine-astrid>
