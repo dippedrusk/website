@@ -120,7 +120,7 @@ The buildings in the background have stayed the same since the film, which was u
 
 Finally, she takes tram 19 at a stop below street level.
 This is _not_ a location on the tour as it does not exist anymore.
-Rather than going from Groot-Bijgaarden to Place St-Denis as indicated in this shot, the 19 now goes from De Wand to Simonis.[^19-current route]
+Rather than going from Groot-Bijgaarden to Place St-Denis as indicated in this shot, the 19 now goes from De Wand to Simonis.[^19-current-route]
 This new route bypasses all the underground premetro stations it previously took, which have also since been converted to metro stations with different train tracks.
 If we didn't know when this film was made, this tram sign would put it between 1968 and 1988.[^19-tram-history]
 
